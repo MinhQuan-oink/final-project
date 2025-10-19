@@ -1,0 +1,429 @@
+*{
+    margin:0;
+    padding:0;
+}
+.header {
+  display: flex;                     /* places logo, nav, icons in one row */
+  justify-content: space-between;    /* pushes logo left, icons right */
+  align-items: center;               /* vertically centers items */
+  background-color:#EED8C8 ; 
+  border-radius:0%;               
+  padding:10px;
+  position: sticky;
+  top:0;
+  z-index: 1000;
+  height:50px;
+}
+
+
+.logo img {
+  width:80px;
+  height: 70px;
+  filter: brightness(0.95) contrast(1.05);
+  margin-top: 10px;
+  padding-left: 20px;
+  padding-bottom:5px;
+
+}
+
+/* NAVIGATION */
+
+.nav ul {
+  display: flex;            
+  flex-direction: row;
+  gap: 200px;                 
+  list-style-type: none;             
+  margin: 0;
+  padding: 0;
+}
+
+.nav ul li a {
+  color: #3B2E2A;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-weight:500;
+  font-size: 20px;
+  transition: color 0.3s ease, background 0.3s ease;
+  text-decoration:none;
+
+}
+
+
+.nav ul li a:hover {
+  background: #f2f2f2;           
+  border-radius: 6px;
+  color: #555;                      
+}
+.icon-users {
+  display: flex;
+  gap: 10px;                      
+  align-items: center;
+}
+.icon-users a {
+  display:flex;
+  width: 55px;
+  height: 55px;      
+  align-items: center;
+  justify-content: center;
+  color: black;
+  font-weight: 500;
+  font-size:20px;
+  text-decoration: none;
+  border-radius: 50%;
+  transition: background 0.3s ease, color 0.3s ease; 
+
+}
+.icon-users a:hover {
+  background: #f2f2f2;           
+}
+/* arrival */
+
+/* ===== HERO SECTION ===== */
+.hero-arrival {
+  display: grid;
+  grid-template-columns: 1fr 1fr;      
+  align-items: stretch;                
+  background-color: #F4E6DE;           
+  height: 600px;                      
+  padding: 0 80px;                    
+  gap: 40px;                          
+}
+
+/* TEXT AREA */
+.hero-text-arrival {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;           
+  align-items: flex-start;         
+  padding-left: 80px;                 
+  margin-top:-20px;
+}
+
+.hero-text-arrival h1 {
+  font-size: 64px;
+  font-weight: 700;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  color: #3B2E2A;
+  margin: 0;                           
+  line-height: 1.1;
+  letter-spacing: 2px;
+}
+
+.button-arrival {
+  margin-top: 24px;
+  padding: 14px 32px;
+  font-size: 18px;
+  font-weight: 600;
+  background-color: #3B2E2A;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.button-arrival:hover {
+  background-color: #5a453e;
+  transform: scale(1.05);
+}
+
+/* IMAGE AREA */
+.arrivalpic {
+  width: auto;
+  height: 100%;                   
+  object-fit: contain;                 
+  object-position: bottom right; 
+  display:block;      
+  filter: brightness(1.07) contrast(0.96) saturate(0.92);
+}
+
+
+
+
+
+
+/* ================= PRODUCT SECTION ================= */
+
+.hero-products {
+  display: grid;                               
+  grid-template-columns: repeat(3, 1fr);
+  gap: 48px;
+  padding: 90px 120px;
+  background-color: #F8F5F2; 
+}
+
+.hero-child {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background: none;
+  box-shadow: none; 
+  padding:0;
+ 
+}
+.productimg { 
+     width:100%;
+     max-width: 300px;
+     height:340px;
+     object-fit: cover;
+     border: 2px solid #E4D7CE;
+     border-radius: 12px;
+     background-color: #FFFFFF;
+     box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+     margin-bottom: 20px;
+     aspect-ratio: 4/5;
+}
+
+/* TEXT */
+.hero-text-child {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top:4px;
+}
+.hero-text-child h1 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #3B2E2A;
+  margin: 4px 0;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+} 
+
+/* chỉnh size và độ đậm của chữ đổi màu margin trên dứoi 4px và trái phải là 0  */
+
+
+
+/* BUTTON */
+.button-child {
+  margin-top: 16px;
+  padding: 12px 0;
+  width: 100%;
+  max-width: 300px;
+  background-color: #3B2E2A;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.button-child:hover {
+  background-color: #5A453E;
+  transform: translateY(-3px);
+}
+
+
+
+
+
+
+/*footer*/
+.footer{
+    background-color:#CBB5A7;
+    margin:0;
+    height:auto;
+    padding:5px 30px;
+   
+} 
+.footer h2 {
+    margin:0;
+} 
+
+.footer-extrain4{
+    display: flex;
+    flex-direction: row;
+    gap: 55px;
+    padding-left:38px;
+   padding-top:5px;
+   padding-bottom:12px;
+   margin:0;
+   
+
+}
+.footer-extrain4 h2{
+    font-size: 22px;
+    font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+}
+.footer-extrain4 h2 a {
+    text-decoration:none;
+    color: #3B2E2A;
+}
+.footer-extrain4 h2 a:hover {
+    text-decoration: underline;
+}
+
+
+.footer-socialmedia {
+  display: flex;
+  gap: 20px;
+  justify-content: flex-end;
+  padding-right: 45px;
+  padding-bottom: 2px;
+}
+
+.footer-socialmedia a {
+  display: inline-flex;              /*  để căn giữa icon */
+  align-items: center;              /*  căn giữa theo chiều dọc */
+  justify-content: center;          /*  căn giữa theo chiều ngang */
+
+  width: 48px;                      /*  kích thước khung cố định */
+  height: 48px;
+  border: 1.5px solid black;        /*  viền khung */
+   border-radius: 15%;             
+  background-color: #F4E6DE;       /*  nền nhẹ để tôn icon */
+  font-size: 22px;                 /*  kích thước icon phù hợp */
+  transition: all 0.3s ease;
+  text-decoration: none;
+  
+}
+
+
+.footer-socialmedia a:visited {
+  color: black;
+}
+
+.footer-socialmedia a { color: black; }    
+
+ 
+
+
+
+
+/* Cơ bản để ảnh và chữ co giãn mượt */
+img, video { max-width: 100%; height: auto; display: block; }
+html { font-size: clamp(16px, 1.6vw, 18px); }
+
+/* ========== TABLET ≤ 1024px ========== */
+@media (max-width: 1024px) {
+  .header { padding: 12px clamp(16px, 4vw, 40px); gap: 12px; height: auto; }
+  .header .nav ul { flex-wrap: wrap; gap: clamp(10px, 2.4vw, 20px); }
+
+  .hero-arrival {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: clamp(16px, 3vw, 40px);
+    padding: 32px clamp(24px, 5vw, 60px);
+    min-height: 60vh; /* tránh cố định 600px khi màn nhỏ hơn */
+    height: auto;
+  }
+  .hero-text-arrival h1 { font-size: clamp(2rem, 5vw, 3.2rem); }
+  .button-arrival { padding: 12px 20px; font-size: 1rem; }
+
+  .hero-products {
+    display: grid;
+    gap: 30px;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 70px 70px;
+  }
+}
+
+/* ========== PHONE ≤ 768px ========== */
+@media (max-width: 768px) {
+.header {
+    display:grid;
+    grid-template-columns:0.5fr 1fr;
+    grid-template-rows: 1fr 1fr ;
+    padding:20px 25px;
+    grid-template-areas:
+    "logo nav"
+    "icon-users icon-users" ;
+    height:100px;;
+    align-items: center;
+    justify-content: center;
+    width:100%;
+    max-width:400px;
+    margin: 0 auto;
+}
+.logo{
+    grid-area:logo;
+}
+.logo img{
+    max-height: 40px;
+    height:auto;
+    padding-right: 30px;
+}
+.nav{
+    grid-area: nav; 
+   
+}
+
+.icon-users{
+    grid-area: icon-users;
+    align-items:center;
+    justify-content: center;
+    gap:20px;
+    width:90%;
+    
+}
+
+
+
+.hero-arrival{
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px 16px;
+    min-height: 56vh;
+  }
+  .hero-text-arrival {
+     display: flex;
+     justify-content: center;
+     gap: 10px;
+     flex-wrap: wrap;
+     flex-direction: row;
+     padding:0 0;
+     padding-top: 20px;
+     padding-right:13px;
+     }
+  .hero-text-arrival h1 { font-size: clamp(1.8rem, 8vw, 2.6rem); }
+  .button-arrival { 
+    width: 100%;
+    max-width: 320px;
+    margin:0;
+   
+ }
+
+  .hero-img-arrival { overflow: hidden; }
+  .arrivalpic {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    object-position: bottom right;
+  }
+
+  .hero-products {
+    display:flex;
+    gap: 12px;
+    padding-inline: 16px;
+    place-content: center;
+    flex-wrap:wrap;
+    padding:9px 8px;
+   
+  }
+
+.footer{
+     padding: 20px 16px; 
+     width: 100%;
+}
+.footer-extrain4{
+    padding-right: 35px;
+    padding-top:0;
+}
+.footer-socialmedia{
+     display: flex;
+       gap: 12px;
+       padding-right:125px;
+       padding-bottom: 0;
+    
+
+}
+
+
+
+}
+
+
+
